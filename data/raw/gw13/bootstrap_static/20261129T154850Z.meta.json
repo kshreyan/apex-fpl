@@ -1,0 +1,13 @@
+{
+  "source": "bootstrap_static",
+  "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+  "retrieved_at": "2026-11-29T15:48:50+00:00",
+  "season": "2026/27",
+  "current_event_id": 12,
+  "next_event_id": 13,
+  "raw_payload_hash": "49d6da282e26f9faee61bbde5525c5e3821a54e8b8f05d29a080888f151e0b68",
+  "schema_version": "1",
+  "license_status": "unauthenticated public read-only FPL API; no auth token or ToS acceptance required as of 2026-08-14. Re-verify periodically \u2014 this is not a substitute for reading the Premier League's actual terms.",
+  "http_status": 200,
+  "content_length": 1805384
+}

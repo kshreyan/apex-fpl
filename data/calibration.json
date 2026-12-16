@@ -38,11 +38,11 @@
         }
       },
       {
-        "brier_contribution": 0.1783,
-        "call_id": "gw02-captain-haul",
-        "gameweek": 2,
+        "brier_contribution": 0.3128,
+        "call_id": "gw15-captain-haul",
+        "gameweek": 15,
         "outcome": true,
-        "predicted_probability": 0.5777,
+        "predicted_probability": 0.4407,
         "subject": {
           "kind": "captain",
           "player_id": "411",
@@ -50,11 +50,11 @@
         }
       },
       {
-        "brier_contribution": 0.1541,
-        "call_id": "gw09-captain-haul",
-        "gameweek": 9,
-        "outcome": false,
-        "predicted_probability": 0.3925,
+        "brier_contribution": 0.1783,
+        "call_id": "gw02-captain-haul",
+        "gameweek": 2,
+        "outcome": true,
+        "predicted_probability": 0.5777,
         "subject": {
           "kind": "captain",
           "player_id": "411",
@@ -118,11 +118,11 @@
   },
   "captaincy": {
     "definition": "captain was the actual highest scorer among the selected starting XI that gameweek",
-    "hit_rate": 0.3571,
+    "hit_rate": 0.3333,
     "hit_rate_suppressed": false,
     "hits": 5,
-    "misses": 9,
-    "n": 14,
+    "misses": 10,
+    "n": 15,
     "per_gameweek": [
       {
         "gameweek": 1,
@@ -179,6 +179,10 @@
       {
         "gameweek": 14,
         "hit": false
+      },
+      {
+        "gameweek": 15,
+        "hit": false
       }
     ]
   },
@@ -217,7 +221,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
     ],
     "total_gameweeks_season": 38
   },
@@ -230,28 +235,28 @@
   "points_forecast_metrics": {
     "by_call_kind": {
       "captain": {
-        "mae": 6.543,
-        "mean_error": -0.081,
-        "n": 14,
-        "rmse": 8.471
+        "mae": 6.308,
+        "mean_error": 0.125,
+        "n": 15,
+        "rmse": 8.221
       },
       "player": {
-        "mae": 2.964,
-        "mean_error": 0.924,
-        "n": 154,
-        "rmse": 3.712
+        "mae": 2.912,
+        "mean_error": 0.805,
+        "n": 165,
+        "rmse": 3.646
       },
       "squad_total": {
-        "mae": 12.393,
-        "mean_error": 10.125,
-        "n": 14,
-        "rmse": 14.642
+        "mae": 12.1,
+        "mean_error": 8.917,
+        "n": 15,
+        "rmse": 14.295
       }
     },
-    "mae": 3.965,
-    "mean_error": 1.555,
-    "n": 182,
-    "rmse": 5.803
+    "mae": 3.88,
+    "mean_error": 1.377,
+    "n": 195,
+    "rmse": 5.671
   },
   "points_vs_baselines": {
     "by_gameweek": [
@@ -352,18 +357,25 @@
         "model": 47,
         "template_team": 46,
         "top_10k": null
+      },
+      {
+        "average_manager": 55,
+        "gameweek": 15,
+        "model": 40,
+        "template_team": 70,
+        "top_10k": null
       }
     ],
-    "cumulative_average_manager_points": 735.0,
-    "cumulative_model_points": 797.0,
-    "cumulative_template_team_points": 803.0,
+    "cumulative_average_manager_points": 790.0,
+    "cumulative_model_points": 837.0,
+    "cumulative_template_team_points": 873.0,
     "cumulative_top_10k_points": null,
-    "diff_vs_average_manager": 62.0,
-    "diff_vs_template_team": -6.0,
+    "diff_vs_average_manager": 47.0,
+    "diff_vs_template_team": -36.0,
     "diff_vs_top_10k": null
   },
   "probability_metrics": {
-    "brier_score": 0.1711,
+    "brier_score": 0.1805,
     "calibration_bins": [
       {
         "actual_rate": null,
@@ -411,7 +423,7 @@
           0.4,
           0.5
         ],
-        "n": 0,
+        "n": 1,
         "predicted_mean": null,
         "suppressed": true
       },
@@ -466,14 +478,14 @@
         "suppressed": true
       }
     ],
-    "log_loss": 0.5245,
-    "n": 14
+    "log_loss": 0.5441,
+    "n": 15
   },
-  "rebuilt_at_utc": "2026-12-15T02:20:16Z",
+  "rebuilt_at_utc": "2026-12-16T02:34:05Z",
   "schema_version": "1.0",
   "small_sample_policy": {
     "behavior_below_min": "the raw count is always shown; any rate/percentage computed from fewer than min_n observations is reported as null (suppressed), not a misleadingly precise number",
     "min_n_for_rate_display": 10
   },
-  "source_commit": "a3ab6000db54fd78c841abe0f21707e538e38c6a"
+  "source_commit": "4615fdd7b1c40ed9ac32feab0fe76cb144282015"
 }

@@ -118,11 +118,11 @@
   },
   "captaincy": {
     "definition": "captain was the actual highest scorer among the selected starting XI that gameweek",
-    "hit_rate": 0.3125,
+    "hit_rate": 0.2941,
     "hit_rate_suppressed": false,
     "hits": 5,
-    "misses": 11,
-    "n": 16,
+    "misses": 12,
+    "n": 17,
     "per_gameweek": [
       {
         "gameweek": 1,
@@ -187,6 +187,10 @@
       {
         "gameweek": 16,
         "hit": false
+      },
+      {
+        "gameweek": 17,
+        "hit": false
       }
     ]
   },
@@ -229,7 +233,8 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "total_gameweeks_season": 38
   },
@@ -242,28 +247,28 @@
   "points_forecast_metrics": {
     "by_call_kind": {
       "captain": {
-        "mae": 6.279,
-        "mean_error": -0.248,
-        "n": 16,
-        "rmse": 8.093
+        "mae": 6.233,
+        "mean_error": -0.557,
+        "n": 17,
+        "rmse": 7.964
       },
       "player": {
-        "mae": 2.909,
-        "mean_error": 0.781,
-        "n": 176,
-        "rmse": 3.645
+        "mae": 2.93,
+        "mean_error": 0.737,
+        "n": 187,
+        "rmse": 3.656
       },
       "squad_total": {
-        "mae": 11.446,
-        "mean_error": 8.463,
-        "n": 16,
-        "rmse": 13.847
+        "mae": 10.905,
+        "mean_error": 7.833,
+        "n": 17,
+        "rmse": 13.445
       }
     },
-    "mae": 3.825,
-    "mean_error": 1.292,
-    "n": 208,
-    "rmse": 5.571
+    "mae": 3.797,
+    "mean_error": 1.184,
+    "n": 221,
+    "rmse": 5.485
   },
   "points_vs_baselines": {
     "by_gameweek": [
@@ -378,18 +383,25 @@
         "model": 52,
         "template_team": 68,
         "top_10k": null
+      },
+      {
+        "average_manager": 60,
+        "gameweek": 17,
+        "model": 46,
+        "template_team": 68,
+        "top_10k": null
       }
     ],
-    "cumulative_average_manager_points": 858.0,
-    "cumulative_model_points": 889.0,
-    "cumulative_template_team_points": 941.0,
+    "cumulative_average_manager_points": 918.0,
+    "cumulative_model_points": 935.0,
+    "cumulative_template_team_points": 1009.0,
     "cumulative_top_10k_points": null,
-    "diff_vs_average_manager": 31.0,
-    "diff_vs_template_team": -52.0,
+    "diff_vs_average_manager": 17.0,
+    "diff_vs_template_team": -74.0,
     "diff_vs_top_10k": null
   },
   "probability_metrics": {
-    "brier_score": 0.1784,
+    "brier_score": 0.1759,
     "calibration_bins": [
       {
         "actual_rate": null,
@@ -427,7 +439,7 @@
           0.3,
           0.4
         ],
-        "n": 7,
+        "n": 8,
         "predicted_mean": null,
         "suppressed": true
       },
@@ -492,14 +504,14 @@
         "suppressed": true
       }
     ],
-    "log_loss": 0.5404,
-    "n": 16
+    "log_loss": 0.5355,
+    "n": 17
   },
-  "rebuilt_at_utc": "2026-12-27T13:46:46Z",
+  "rebuilt_at_utc": "2026-12-28T17:05:31Z",
   "schema_version": "1.0",
   "small_sample_policy": {
     "behavior_below_min": "the raw count is always shown; any rate/percentage computed from fewer than min_n observations is reported as null (suppressed), not a misleadingly precise number",
     "min_n_for_rate_display": 10
   },
-  "source_commit": "7c193a8460f1a75ede7b9a65c1131860b5182189"
+  "source_commit": "0fe2d3dbaf89d7ae981ea3ab96aa76b13c108572"
 }

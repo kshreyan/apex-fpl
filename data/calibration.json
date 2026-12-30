@@ -215,7 +215,8 @@
       15,
       16,
       17,
-      18
+      18,
+      19
     ],
     "gameweeks_scored": [
       1,
@@ -507,11 +508,11 @@
     "log_loss": 0.5355,
     "n": 17
   },
-  "rebuilt_at_utc": "2026-12-29T15:21:14Z",
+  "rebuilt_at_utc": "2026-12-30T14:36:47Z",
   "schema_version": "1.0",
   "small_sample_policy": {
     "behavior_below_min": "the raw count is always shown; any rate/percentage computed from fewer than min_n observations is reported as null (suppressed), not a misleadingly precise number",
     "min_n_for_rate_display": 10
   },
-  "source_commit": "b27c46b042768b8db8f206fc40c91588fb30df27"
+  "source_commit": "8a49077d4bb68bc29acdf0f18fd1ac4240437d50"
 }

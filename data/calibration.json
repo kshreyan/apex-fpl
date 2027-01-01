@@ -521,11 +521,11 @@
     "log_loss": 0.5558,
     "n": 18
   },
-  "rebuilt_at_utc": "2026-12-31T22:12:46Z",
+  "rebuilt_at_utc": "2027-01-01T03:13:32Z",
   "schema_version": "1.0",
   "small_sample_policy": {
     "behavior_below_min": "the raw count is always shown; any rate/percentage computed from fewer than min_n observations is reported as null (suppressed), not a misleadingly precise number",
     "min_n_for_rate_display": 10
   },
-  "source_commit": "58e622cf2460ad322380d3ee40ee78601c3e9d60"
+  "source_commit": "15eff7bcc07841a5c7811a7cb4e385a78a33a941"
 }
